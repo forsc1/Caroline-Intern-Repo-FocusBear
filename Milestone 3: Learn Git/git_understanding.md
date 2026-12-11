@@ -1,0 +1,28 @@
+# Reflection 
+
+## Why is pushing directly to main problematic?
+- Creates bugs, breaking changes into the shared codebase without other developers to review them first.
+- Using separate branches allows developers to make and test changes independently before integrating them into the main codebase.
+- Developers work can be disrupted and it can affect production if the main branch is connected to an automated deployment process.
+
+
+## How do branches help with reviewing code?
+- They allow developers to isolate thier changes and submit them through pull requests
+- Other team members can review the changes and provide feedback before its integrated to identify potential issue before the code is merged to main. 
+- Branches help maintain code quality and makes collaboration more structured and less messy.
+
+
+## What happens if two people edit the same file on different branches?
+Git may be able to merge the changes automatically, however if thier changes overlap, git would produce a merge conflict, meaning the developers would need to thoroughly review and manually resolve the code before the code can be merged properly onto the main branch.
+
+
+# What is the difference between staging and committing?
+Staging allows developers to select which changes they want to include in thier enxt commit using the git add command, whereas commiting saves a snapshot of those staged changes to the local repo's version history using git commit. Staging is used to prepare the step, whereas committing records the changes in git's history.
+
+
+# Why does Git separate these two steps?
+It allows developers more control over which changes are included in each commit, which contributes to organising related changes into meaningful commits rather than committing every modified file at once. This in turn creates an easier to understand commit history for reviewing and debugging.
+
+
+# When would you want to stage changes without committing?
+A situation where staging changes is useful is when I am working on multiple features or fixing several issues at once. This is because staging allows me to sperate related changes while continuing to work on other parts of the codebase. Furthermore, it allows me to ensure that unrelated files are not accidentally included before I commit the changes.
