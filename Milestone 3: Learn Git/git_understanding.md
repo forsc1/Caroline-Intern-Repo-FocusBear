@@ -61,3 +61,17 @@ Poor commit messages that are vague or misleading can cause issues by making it 
 - Overly detailed: Changed the login button colour and updated
   the CSS padding from 10px to 12px and adjusted the margin
 - Well-structured: fix: improve login button styling and spacing
+
+
+
+## Creating & Reviewing Pull Requests
+
+### Why are PRs important in a team workflow?
+Pull requests are important to a team workflow because they allow developers to rivew and discuss changes before they are merged onto the main branch. This in turn helps maintain code quality and aid code reviews. 
+
+### What makes a well-structured PR?
+Having a well-structured PR means having a clear title and a concise and relevant description of the changes made to the branch. Furthermore, including the relevant issue links and testing information is also imperative context for the a PR to show that it directly resolves or contributes to the project's goals. Additionally, the PR should focus on a specific task rather than combining unrelated changes. 
+
+
+### What did you learn from reviewing an open-source PR?
+I learnt that PR reviews are a structured and organised opportunity for developers to discuss their implementation choices and recieve suggestions for improvement or identify potential issues. Having a clear outlet for review allows efficient and easy access to changing specific parts of the code in response to feedback before the PR is approved and merged.
