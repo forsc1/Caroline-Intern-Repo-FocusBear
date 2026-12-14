@@ -120,3 +120,42 @@ Breaking down functions is beneficial because it improves readability and mainta
 ### How did refactoring improve the structure of the code?
 
 Refactoring the code helped seperate parameter parsing from the main function, this made `acceptParams()` easier to understand because you don't have to interpret the implementation details of parameter parsing. Furthermore, it also allowed `parseParameters()` to be tested independently. I believe that in a collaborative environment like Focus Bear, this approach would make it easier for developers to understand and modify unfamiliar sections of the codebase.
+
+
+## Naming Variables & Functions
+
+### Original Code (Created using AI)
+
+```javascript
+function check(u, h) {
+  const c = h.filter(x => x.userId === u && x.completed);
+  return c.length;
+}
+```
+
+### Refactored Code
+
+```javascript
+function countCompletedHabits(userId, habits) {
+  const completedHabits = habits.filter(
+    habit => habit.userId === userId && habit.completed
+  );
+
+  return completedHabits.length;
+}
+```
+
+### What makes a good variable or function name?
+
+A good variable or function name is mainly descriptive and concise, making sure it accurately communicates the purpose without requiring additional explanation.
+
+
+
+### What issues can arise from poorly named variables?
+
+Some issues that can arise are that it can cause incorrect assumptions from your team members who review your code, which can lead to implementation errors and therefore decrease productivity. This is particularly relevant in larger codebases as it's easier to cause confusion and introduce more complexity to code reviews.
+
+### How did refactoring improve code readability?
+
+I refactored the code by replacing vague names with descriptive ones that made the purpose of the function immediately apparent without changing the behaviour of the code itself. I believe this is important at Focus Bear, as developers need to understand and maintain code written by other team members.
+
