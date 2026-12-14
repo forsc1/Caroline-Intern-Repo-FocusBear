@@ -68,3 +68,55 @@ In my testing file where I put my name and age as example variables, ESLint iden
 ## Did formatting the code make it easier to read?
 
 I believe so. Formatting the code aided consistency which made it easier to follow. Moreover, I believe that automating this process at Focus Bear would help maintain consistent coding standards across contributions from different developers.
+
+
+## Writing Small, Focused Functions
+
+### Original Code
+
+Source: [Express.js 3.21.2 - utils.js](https://app.unpkg.com/express@3.21.2/files/lib/utils.js)
+
+The original `acceptParams()` function is responsible for splitting HTTP header values, extracting parameters, determining their quality weighting and constructing the returned object. Combining these responsibilities makes the function more difficult to maintain and test independently.
+
+### Refactored Code
+
+```javascript
+function parseParameters(parts) {
+  let quality = 1;
+  const params = {};
+
+  for (const part of parts) {
+    const [name, value] = part.split(/ *= */);
+
+    if (name === 'q') {
+      quality = parseFloat(value);
+    } else {
+      params[name] = value;
+    }
+  }
+
+  return { quality, params };
+}
+
+function acceptParams(header, index) {
+  const [value, ...parts] = header.split(/ *; */);
+  const { quality, params } = parseParameters(parts);
+
+  return {
+    value,
+    quality,
+    params,
+    originalIndex: index,
+  };
+}
+```
+
+### Why is breaking down functions beneficial?
+
+Breaking down functions is beneficial because it improves readability and maintainability for the code. It also aids debugging and unit testing because individual responsibilities can be tested independently.
+
+
+
+### How did refactoring improve the structure of the code?
+
+Refactoring the code helped seperate parameter parsing from the main function, this made `acceptParams()` easier to understand because you don't have to interpret the implementation details of parameter parsing. Furthermore, it also allowed `parseParameters()` to be tested independently. I believe that in a collaborative environment like Focus Bear, this approach would make it easier for developers to understand and modify unfamiliar sections of the codebase.
