@@ -38,3 +38,33 @@ function calculateDiscountedPrice(
 This is fundamentally the same code except it is more readable as it uses more descriptive names and an explicit
 return type. It also uses fewer variables. Through these changes, it is easier to understand the code's purpose without adding additional comments for explanations.
 
+## Terminal Output
+
+```text
+(base) forsc1@MacBook-Pro-4 Caroline-Intern-Repo-FocusBear % npx eslint formatting_test.js
+
+/Users/forsc1/Caroline-Intern-Repo-FocusBear/formatting_test.js
+  1:1  error  Unexpected var, use let or const instead        no-var
+  2:5  error  'age' is never reassigned. Use 'const' instead  prefer-const
+
+✖ 2 problems (2 errors, 0 warnings)
+  2 errors and 0 warnings potentially fixable with the `--fix` option.
+
+(base) forsc1@MacBook-Pro-4 Caroline-Intern-Repo-FocusBear % npx eslint formatting_test.js --fix
+npx prettier formatting_test.js --write
+formatting_test.js 22ms
+(base) forsc1@MacBook-Pro-4 Caroline-Intern-Repo-FocusBear % npx eslint formatting_test.js
+(base) forsc1@MacBook-Pro-4 Caroline-Intern-Repo-FocusBear %
+```
+
+## Why is code formatting important?
+
+Code formatting is important because it creates consistency, improving the readability of a repository. It also reduces unnecessary formatting discussions during code reviews.
+
+## What issues did the linter detect?
+
+In my testing file where I put my name and age as example variables, ESLint identified unnecessary uses of `var` and `let` where `const`could be used instead. In addition, Prettier also corrected inconsistent spacing and quotation marks.
+
+## Did formatting the code make it easier to read?
+
+I believe so. Formatting the code aided consistency which made it easier to follow. Moreover, I believe that automating this process at Focus Bear would help maintain consistent coding standards across contributions from different developers.
