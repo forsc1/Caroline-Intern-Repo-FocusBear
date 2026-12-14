@@ -66,6 +66,16 @@ Poor commit messages that are vague or misleading can cause issues by making it 
 
 ## Creating & Reviewing Pull Requests
 
+
+### Practical PR exercise
+
+I created a new branch called `docs/git-pr-reflection`, where I updated git_understanding.md with my reflections and committed the changes. I successfully ended up pushing the branch to main.
+
+PR: https://github.com/forsc1/Caroline-Intern-Repo-FocusBear/pull/68
+
+Branch: https://github.com/forsc1/Caroline-Intern-Repo-FocusBear/tree/docs/git-pr-reflection
+
+
 ### Why are PRs important in a team workflow?
 Pull requests are important to a team workflow because they allow developers to rivew and discuss changes before they are merged onto the main branch. This in turn helps maintain code quality and aid code reviews. 
 
@@ -76,6 +86,10 @@ Having a well-structured PR means having a clear title and a concise and relevan
 ### What did you learn from reviewing an open-source PR?
 I learnt that PR reviews are a structured and organised opportunity for developers to discuss their implementation choices and recieve suggestions for improvement or identify potential issues. Having a clear outlet for review allows efficient and easy access to changing specific parts of the code in response to feedback before the PR is approved and merged.
 
+
+PR reviewed: https://github.com/react/react-native-website/pull/4397
+
+In this PR, the reviewer questioned an unnecessary try-catch block, and the contributor explained why it was initially needed.The discussion helped identify an underlying library bug. Once this was fixed, the contributor updated the PR and received approval. This interaction demonstrated how code reviews can identify underlying technical issues rather than simply reviewing the code's quality.
 
 
 ## Debugging with git bisect
