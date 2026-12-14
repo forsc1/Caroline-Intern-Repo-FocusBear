@@ -90,3 +90,27 @@ I believe the likely scenario in which I'd use git bisect is when a feature I've
 Git bisect boost productivity relative to manually checking the commit history, this is because it eliminates roughly half of the remaining commits with each test. This tool is particularly useful in projects with large commit history and mutliple collaborators, therefore, its important to be familar with when working on Focus Bear's frontend code.
 
 
+## Advanced Git Commands & When to Use Them
+
+### What does each command do?
+git checkout main -- <file>: Restores the specific file from the main branch without switching branches.
+
+git cherry-pick <commit>: Applies an individual commit to the current branch without merging the entire branch.
+
+git log: Displays the full commit history that includes the authors who made the commits, timestamps etc.
+
+git blame <file>: Identifies the commit and author responsible for the last modification of each line.
+
+
+### When would you use them in a real project?
+checkout: It would be used when restoring a file to the last known working version without affecting unrelated files. For example, if changes to a Focus Bear UI component introduce unexpected behaviour, I could restore that file from main without losing changes made to other files.
+
+cherry-pick: Likely be used when applying a specific bug fix from another branch without including unrelated changes from that branch. This is useful in my work when another developer fixes a bug in the web app, I could apply that specific fix to my branch without merging their unfinished features or unrelated changes.
+
+log: When needing to investigate previous changes and understand how a project has evolved. When working on an unfamiliar part of the Focus Bear codebase, I could review its commit history to understand previous changes and development decisions.
+
+blame: When investigating why a particular line of code was changed to identify its original context. If I encounter unexpected behaviour or unfamiliar code, I could identify who last modified the relevant lines and review the associated commit or ask the developer for further context.
+
+### What surprised you about these commands?
+I found it interesting how much control Git provides over individual commits to the specific lines of code in each file. These
+commands make it easier to investigate and selectively apply changes without disrupting unrelated work on the repository.
