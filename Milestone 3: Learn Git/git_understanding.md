@@ -41,3 +41,23 @@ You can resolve it with a VS code merger editor. I would make sure to review the
 
 ## What did you learn?
 I've learned that merge conflicts are a normal part of working in a team of developers. Making sure to regularly update branches with incremental development and communicating with my team is crucial to help reduce the number of conflicts I create. I've also learnt that its important to review conflicting changes carefully to avoid losing someone's work.
+
+
+## Writing Meaningful Commit Messages
+
+### What makes a good commit message?
+What makes a good commit message is to ensure that it is clear and accurately describes the changes made on the branch. It should use direct and precise language, such as "add" or "fix" to prioritise efficient understanding, and additional context is included when necessary.
+
+
+### How does a clear commit message help in team collaboration?
+Having clear commit messages contribute to allowing team members to understand changes to code without having to inspect/analyse the file everytime an increment is made. This in turn increases productivity and communication and makes tracking development progress much easier.
+
+
+### How can poor commit messages cause issues later?
+Poor commit messages that are vague or misleading can cause issues by making it difficult to understand why changes were made, and identify the source of bugs. Furthermore, it makes it hard to revert changes to files because its hard to find where specific code was implemented without the appropriate commit labels.
+
+### Examples of Commit Messages
+- Vague: fixed stuff
+- Overly detailed: Changed the login button colour and updated
+  the CSS padding from 10px to 12px and adjusted the margin
+- Well-structured: fix: improve login button styling and spacing
