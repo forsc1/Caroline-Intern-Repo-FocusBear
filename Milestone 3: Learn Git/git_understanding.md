@@ -16,13 +16,28 @@
 Git may be able to merge the changes automatically, however if thier changes overlap, git would produce a merge conflict, meaning the developers would need to thoroughly review and manually resolve the code before the code can be merged properly onto the main branch.
 
 
-# What is the difference between staging and committing?
+# Staging Vs Committing 
+
+## What is the difference between staging and committing?
 Staging allows developers to select which changes they want to include in thier enxt commit using the git add command, whereas commiting saves a snapshot of those staged changes to the local repo's version history using git commit. Staging is used to prepare the step, whereas committing records the changes in git's history.
 
 
-# Why does Git separate these two steps?
+## Why does Git separate these two steps?
 It allows developers more control over which changes are included in each commit, which contributes to organising related changes into meaningful commits rather than committing every modified file at once. This in turn creates an easier to understand commit history for reviewing and debugging.
 
 
-# When would you want to stage changes without committing?
+## When would you want to stage changes without committing?
 A situation where staging changes is useful is when I am working on multiple features or fixing several issues at once. This is because staging allows me to sperate related changes while continuing to work on other parts of the codebase. Furthermore, it allows me to ensure that unrelated files are not accidentally included before I commit the changes.
+
+# Merge Conflict & Resolution 
+
+## What caused the conflict?
+A merge conflict occurs when two branches contain changes that overlap or interfere with eachother in the same file and git cannot determine automatically which changes to keep, so the developer needs to manually check the files.
+
+
+## How did you resolve it?
+You can resolve it with a VS code merger editor. I would make sure to review the current and incoming changes, decide which changes to keep or combine them manually. Once the editing process is done I would save the file and stage the resolved changes and then complete the merge conflict.
+
+
+## What did you learn?
+I've learned that merge conflicts are a normal part of working in a team of developers. Making sure to regularly update branches with incremental development and communicating with my team is crucial to help reduce the number of conflicts I create. I've also learnt that its important to review conflicting changes carefully to avoid losing someone's work.
