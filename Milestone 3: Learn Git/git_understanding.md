@@ -8,19 +8,19 @@
 
 ## How do branches help with reviewing code?
 
-- They allow developers to isolate thier changes and submit them through pull requests
+- They allow developers to isolate their changes and submit them through pull requests
 - Other team members can review the changes and provide feedback before its integrated to identify potential issue before the code is merged to main.
 - Branches help maintain code quality and makes collaboration more structured and less messy.
 
 ## What happens if two people edit the same file on different branches?
 
-Git may be able to merge the changes automatically, however if thier changes overlap, git would produce a merge conflict, meaning the developers would need to thoroughly review and manually resolve the code before the code can be merged properly onto the main branch.
+Git may be able to merge the changes automatically, however if their changes overlap, git would produce a merge conflict, meaning the developers would need to thoroughly review and manually resolve the code before the code can be merged properly onto the main branch.
 
 # Staging Vs Committing
 
 ## What is the difference between staging and committing?
 
-Staging allows developers to select which changes they want to include in thier enxt commit using the git add command, whereas commiting saves a snapshot of those staged changes to the local repo's version history using git commit. Staging is used to prepare the step, whereas committing records the changes in git's history.
+Staging allows developers to select which changes they want to include in thier next commit using the git add command, whereas committing saves a snapshot of those staged changes to the local repo's version history using git commit. Staging is used to prepare the step, whereas committing records the changes in git's history.
 
 ## Why does Git separate these two steps?
 
@@ -28,13 +28,13 @@ It allows developers more control over which changes are included in each commit
 
 ## When would you want to stage changes without committing?
 
-A situation where staging changes is useful is when I am working on multiple features or fixing several issues at once. This is because staging allows me to sperate related changes while continuing to work on other parts of the codebase. Furthermore, it allows me to ensure that unrelated files are not accidentally included before I commit the changes.
+A situation where staging changes is useful is when I am working on multiple features or fixing several issues at once. This is because staging allows me to seperate related changes while continuing to work on other parts of the codebase. Furthermore, it allows me to ensure that unrelated files are not accidentally included before I commit the changes.
 
 # Merge Conflict & Resolution
 
 ## What caused the conflict?
 
-A merge conflict occurs when two branches contain changes that overlap or interfere with eachother in the same file and git cannot determine automatically which changes to keep, so the developer needs to manually check the files.
+A merge conflict occurs when two branches contain changes that overlap or interfere with each other in the same file and git cannot determine automatically which changes to keep, so the developer needs to manually check the files.
 
 ## How did you resolve it?
 
@@ -52,7 +52,7 @@ What makes a good commit message is to ensure that it is clear and accurately de
 
 ### How does a clear commit message help in team collaboration?
 
-Having clear commit messages contribute to allowing team members to understand changes to code without having to inspect/analyse the file everytime an increment is made. This in turn increases productivity and communication and makes tracking development progress much easier.
+Having clear commit messages contribute to allowing team members to understand changes to code without having to inspect/analyse the file every time an increment is made. This in turn increases productivity and communication and makes tracking development progress much easier.
 
 ### How can poor commit messages cause issues later?
 
@@ -77,7 +77,7 @@ Branch: <https://github.com/forsc1/Caroline-Intern-Repo-FocusBear/tree/docs/git-
 
 ### Why are PRs important in a team workflow?
 
-Pull requests are important to a team workflow because they allow developers to rivew and discuss changes before they are merged onto the main branch. This in turn helps maintain code quality and aid code reviews.
+Pull requests are important to a team workflow because they allow developers to review and discuss changes before they are merged onto the main branch. This in turn helps maintain code quality and aid code reviews.
 
 ### What makes a well-structured PR?
 
@@ -85,7 +85,7 @@ Having a well-structured PR means having a clear title and a concise and relevan
 
 ### What did you learn from reviewing an open-source PR?
 
-I learnt that PR reviews are a structured and organised opportunity for developers to discuss their implementation choices and recieve suggestions for improvement or identify potential issues. Having a clear outlet for review allows efficient and easy access to changing specific parts of the code in response to feedback before the PR is approved and merged.
+I learnt that PR reviews are a structured and organised opportunity for developers to discuss their implementation choices and receive suggestions for improvement or identify potential issues. Having a clear outlet for review allows efficient and easy access to changing specific parts of the code in response to feedback before the PR is approved and merged.
 
 PR reviewed: <https://github.com/react/react-native-website/pull/4397>
 
@@ -103,7 +103,7 @@ I believe the likely scenario in which I'd use git bisect is when a feature I've
 
 ### How does it compare to manually reviewing commits?
 
-Git bisect boost productivity relative to manually checking the commit history, this is because it eliminates roughly half of the remaining commits with each test. This tool is particularly useful in projects with large commit history and mutliple collaborators, therefore, its important to be familar with when working on Focus Bear's frontend code.
+Git bisect boost productivity relative to manually checking the commit history, this is because it eliminates roughly half of the remaining commits with each test. This tool is particularly useful in projects with large commit history and multiple collaborators, therefore, its important to be familiar with when working on Focus Bear's frontend code.
 
 ## Advanced Git Commands & When to Use Them
 

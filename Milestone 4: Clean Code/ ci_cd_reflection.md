@@ -6,7 +6,7 @@ The purpose of continuous integration is to for regularly integrating code chang
 
 ## How does automating style checks improve project quality?
 
-It imrpoves project qualiyt by maintaining consistenct across a codebase and reduces human error, allowing developers to focus on more important aspects of code reviews. Having markdown linting and spell checks also help improve the readability of project documentation for developers.
+It improves project quality by maintaining consistent across a codebase and reduces human error, allowing developers to focus on more important aspects of code reviews. Having markdown linting and spell checks also help improve the readability of project documentation for developers.
 
 ## What are some challenges with enforcing checks in CI/CD?
 
@@ -24,3 +24,5 @@ The initial workflow detected numerous formatting violations and spelling errors
 
 I also noticed that the spell checker flagged valid Australian English spellings, demonstrating why linting tools need to
 be configured according to the team's requirements.
+
+[View CI workflow results](https://github.com/forsc1/Caroline-Intern-Repo-FocusBear/actions/runs/49224306075/job/151432912433)
