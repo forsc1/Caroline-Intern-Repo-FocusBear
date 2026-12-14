@@ -75,3 +75,18 @@ Having a well-structured PR means having a clear title and a concise and relevan
 
 ### What did you learn from reviewing an open-source PR?
 I learnt that PR reviews are a structured and organised opportunity for developers to discuss their implementation choices and recieve suggestions for improvement or identify potential issues. Having a clear outlet for review allows efficient and easy access to changing specific parts of the code in response to feedback before the PR is approved and merged.
+
+
+
+## Debugging with git bisect
+
+### What does git bisect do?
+Git bisects is a tool that uses a binary search algorithm to identify which commit introduced a bug to the repository. It works by marking each commit as good or bad and progressively narrowing down the commit history until the commit with the problematic code is identified.
+
+### When would you use it in a real-world debugging situation?
+I believe the likely scenario in which I'd use git bisect is when a feature I've previously worked on stops functioning properly and there have been too many commits to manually check when the last working version was in the branch. 
+
+### How does it compare to manually reviewing commits?
+Git bisect boost productivity relative to manually checking the commit history, this is because it eliminates roughly half of the remaining commits with each test. This tool is particularly useful in projects with large commit history and mutliple collaborators, therefore, its important to be familar with when working on Focus Bear's frontend code.
+
+
