@@ -62,3 +62,10 @@ A potential pitfall may be using numerous utility classes, as this can make JSX 
 
 In my habit list component, I addressed these issues by generating unique IDs, updating state immutably using the
 spread operator and validating user input before adding new habits.
+
+## Navigation with React Router
+
+### What are the advantages of client-side routing?
+
+Client-side routing allows users to navigate between pages without requiring the browser to reload the entire application.This provides a faster and smoother user experience while reducing unnecessary requests to the server. React Router
+also supports organising pages into separate components which benefits efficient code production. I believe that at Focus Bear, client-side routing could enable seamless navigation between different sections of the application, such as the dashboard and the user profile.

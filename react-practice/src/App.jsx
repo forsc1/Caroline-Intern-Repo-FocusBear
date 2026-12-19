@@ -1,15 +1,27 @@
-import Counter from './Counter.jsx';
-import HabitList from './HabitList.jsx';
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import Home from './Home.jsx';
+import Profile from './Profile.jsx';
 
 function App() {
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center gap-8 bg-orange-50">
-      <h1 className="text-5xl font-bold text-amber-950">
-        Hello, Focus Bear!
-      </h1>
-      <Counter />
-      <HabitList />
-    </div>
+    <BrowserRouter>
+      <div className="min-h-screen bg-orange-50 text-amber-950">
+        <nav className="flex gap-8 bg-amber-950 p-5 text-white">
+          <Link to="/" className="hover:text-orange-300">
+            Home
+          </Link>
+
+          <Link to="/profile" className="hover:text-orange-300">
+            Profile
+          </Link>
+        </nav>
+
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/profile" element={<Profile />} />
+        </Routes>
+      </div>
+    </BrowserRouter>
   );
 }
 
