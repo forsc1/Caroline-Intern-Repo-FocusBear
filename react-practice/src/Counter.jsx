@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import Button from './Button.jsx';
 
 function Counter() {
   const [count, setCount] = useState(0);
@@ -9,12 +10,9 @@ function Counter() {
         Count: {count}
       </p>
 
-      <button
-        onClick={() => setCount(previousCount => previousCount + 1)}
-        className="rounded-lg bg-orange-700 px-6 py-3 text-white hover:bg-orange-800"
-      >
+      <Button onClick={() => setCount(previousCount => previousCount + 1)}>
         Increment
-      </button>
+      </Button>
     </div>
   );
 }

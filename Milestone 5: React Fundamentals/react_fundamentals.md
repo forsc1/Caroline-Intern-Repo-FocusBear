@@ -40,3 +40,13 @@ I had trouble navigating the Tailwind CSS and experimented with different Tailwi
 ### What happens if we modify state directly instead of using setState?
 
 When you directly modify the state, it does not notify React that the state has changed, meaning the component may not re-render and the user interface can display outdated information. Therefore, using the state setter function, such as `setCount`, schedules a state update and allows React to re-render the component with the updated value. This is particularly relevant to Focus Bear when dynamically displaying habit completion counts and timers. And can also be used when implementing user progress UI features.
+
+## Styling with Tailwind CSS
+
+### What are the advantages of using Tailwind CSS?
+
+Tailwind CSS allows developers to style components directly using utility classes without maintaining separate CSS files, this allows for more efficient coding and repo organisation.  With an application, reusable components with consistent Tailwind styling could help maintain a cohesive user interface, which is important for FocusBear.
+
+### What are some potential pitfalls?
+
+A potential pitfall may be using numerous utility classes, as this can make JSX more cluttered and difficult to read. Developers also need to familiarise themselves with Tailwind's naming conventions. Furthermore, repeated combinations of utility classes can introduce code duplication. Creating reusable components, such as the Button component in this exercise, helps address this issue.
