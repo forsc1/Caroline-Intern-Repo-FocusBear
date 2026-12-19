@@ -33,5 +33,10 @@ and independent pieces of code. This improves readability and maintainability ac
 
 ## What challenges did you face during the setup?
 
-
 I had trouble navigating the Tailwind CSS and experimented with different Tailwind utility classes to improve the colour contrast and readability of the page, using a warmer colour palette inspired by Focus Bear. Overall, setting up React with Vite and Tailwind CSS was relatively straightforward once the configuration was correct.
+
+## Handling State & User Input
+
+### What happens if we modify state directly instead of using setState?
+
+When you directly modify the state, it does not notify React that the state has changed, meaning the component may not re-render and the user interface can display outdated information. Therefore, using the state setter function, such as `setCount`, schedules a state update and allows React to re-render the component with the updated value. This is particularly relevant to Focus Bear when dynamically displaying habit completion counts and timers. And can also be used when implementing user progress UI features.

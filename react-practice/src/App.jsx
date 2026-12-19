@@ -1,9 +1,12 @@
+import Counter from './Counter.jsx';
+
 function App() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-orange-50">
+    <div className="flex min-h-screen flex-col items-center justify-center gap-8 bg-orange-50">
       <h1 className="text-5xl font-bold text-amber-950">
-        Hello, <span className="text-orange-700">Focus Bear!</span>
+        Hello, Focus Bear!
       </h1>
+      <Counter />
     </div>
   );
 }
