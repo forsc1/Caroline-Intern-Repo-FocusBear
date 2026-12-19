@@ -1,4 +1,5 @@
 import Counter from './Counter.jsx';
+import HabitList from './HabitList.jsx';
 
 function App() {
   return (
@@ -7,6 +8,7 @@ function App() {
         Hello, Focus Bear!
       </h1>
       <Counter />
+      <HabitList />
     </div>
   );
 }

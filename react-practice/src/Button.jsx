@@ -1,7 +1,6 @@
-function Button({ children, onClick }) {
-  return (
+function Button({ children, onClick, type = 'button' }) {  return (
     <button
-      type="button"
+      type={type}
       onClick={onClick}
       className="rounded-lg bg-orange-700 px-6 py-3 font-medium
                  text-white transition-colors hover:bg-orange-800

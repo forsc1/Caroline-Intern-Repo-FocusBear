@@ -50,3 +50,15 @@ Tailwind CSS allows developers to style components directly using utility classe
 ### What are some potential pitfalls?
 
 A potential pitfall may be using numerous utility classes, as this can make JSX more cluttered and difficult to read. Developers also need to familiarise themselves with Tailwind's naming conventions. Furthermore, repeated combinations of utility classes can introduce code duplication. Creating reusable components, such as the Button component in this exercise, helps address this issue.
+
+## Working with Lists & User Input
+
+### What are some common issues when working with lists in React?
+
+- Missing or duplicate keys can prevent React from reliably identifying individual list items.
+- Using array indexes as keys can cause unexpected behaviour when items are removed or reordered.
+- Directly mutating state arrays can prevent React from correctly detecting changes and re-rendering components.
+- Insufficient input validation can allow empty or invalid entries to be added to a list.
+
+In my habit list component, I addressed these issues by generating unique IDs, updating state immutably using the
+spread operator and validating user input before adding new habits.
