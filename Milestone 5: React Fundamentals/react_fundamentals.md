@@ -27,3 +27,11 @@ export default HelloWorld;
 
 Components are the core building blocks of React that allow developers to break down user interfaces into smaller, reusable
 and independent pieces of code. This improves readability and maintainability across an application. Props allow components to receive dynamic data, making them more flexible and reusable.
+
+
+# Setting up a React Project with Tailwind CSS
+
+## What challenges did you face during the setup?
+
+
+I had trouble navigating the Tailwind CSS and experimented with different Tailwind utility classes to improve the colour contrast and readability of the page, using a warmer colour palette inspired by Focus Bear. Overall, setting up React with Vite and Tailwind CSS was relatively straightforward once the configuration was correct.
