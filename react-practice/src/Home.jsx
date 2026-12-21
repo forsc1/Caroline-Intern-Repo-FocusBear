@@ -1,6 +1,7 @@
 import Counter from './Counter.jsx';
 import HabitList from './HabitList.jsx';
 import EffectDemo from './EffectDemo.jsx';
+import MemoDemo from './MemoDemo.jsx';
 
 function Home() {
   return (
@@ -12,6 +13,7 @@ function Home() {
       <Counter />
       <HabitList />
        <EffectDemo />
+       <MemoDemo />
     </div>
   );
 }

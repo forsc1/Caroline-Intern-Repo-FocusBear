@@ -19,3 +19,19 @@ Unnecessary effect executions can cause repeated API requests, redundant calcula
 I created a component that uses two effects. The first logs mounting and cleanup events. The second fetches API data when
 the request counter changes. I used AbortController to cancel pending requests when the component unmounts or another request is initiated.
 
+## Optimizing Performance with useMemo
+
+### How does useMemo improve performance?
+
+useMemo improves performance because it caches the result of a calculation between renders. It does this by recalculating the value when its dependencies change, reducing unnecessary computational work. This hook is useful when processing large datasets and performing expensive operations on them.
+
+
+### When should you avoid using useMemo?
+
+It should generally be avoided for simple calculations where memoization provides little or no performance improvement.Unnecessary memoization can increase code complexity so its important to identify actual performance issues before using it.
+
+
+### What happens if you remove useMemo from your implementation?
+
+Without useMemo, the calculation runs every time the component re-renders, including when the highlight state changes. Whereas with useMemo, the calculation only needs to run again when the number limit changes. This hook could be useful when processing large collections of habit completion records or calculating user productivity statistics in Focus Bear.
+
