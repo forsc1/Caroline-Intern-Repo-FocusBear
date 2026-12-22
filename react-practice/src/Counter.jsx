@@ -1,8 +1,13 @@
 import { useSelector, useDispatch } from "react-redux";
-import { increment, decrement, reset } from "./counterSlice.js";
+import {
+  increment,
+  decrement,
+  reset,
+  selectCount
+} from "./counterSlice.js";
 
 export default function Counter() {
-  const count = useSelector(state => state.counter.count);
+  const count = useSelector(selectCount);
   const dispatch = useDispatch();
 
   return (
