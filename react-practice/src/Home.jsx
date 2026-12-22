@@ -5,6 +5,7 @@ import MemoDemo from './MemoDemo.jsx';
 import { useTranslation } from 'react-i18next';
 import ProfileForm from './ProfileForm.jsx';
 import ApiDemo from './ApiDemo.jsx';
+import DebugDemo from './DebugDemo.jsx';
 
 function Home() {
   const { t, i18n } = useTranslation();
@@ -42,6 +43,7 @@ function Home() {
       <MemoDemo />
       <ProfileForm />
       <ApiDemo />
+      <DebugDemo />
 
     </div>
   );
