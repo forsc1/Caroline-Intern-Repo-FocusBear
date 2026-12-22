@@ -41,6 +41,12 @@ Without useMemo, the calculation runs every time the component re-renders, inclu
 
 useCallback maintains a consistent function reference between renders until its dependencies change. This can prevent unnecessary re-renders when functions are passed as props to memoised child components.
 
+### what you saw in React DevTools when you tested re-renders? Done looks like 1–3 sentences saying whether HabitButton re-rendered when you toggled the theme.
+
+Using the React DevTools Profiler, I observed that toggling the theme caused the parent component to re-render without re-rendering HabitButton. This demonstrated how useCallback and memo can work together to prevent unnecessary renders.
+
+The component is accessible through the Habit Tracker navigation link at the /callback route.
+
 ### How does useCallback work differently from useMemo?
 
 useCallback memoises a function reference, whereas useMemo memoises the result of a calculation. Both can improve performance by avoiding unnecessary work during renders.

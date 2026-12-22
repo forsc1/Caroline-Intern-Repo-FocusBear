@@ -15,11 +15,15 @@ function App() {
           <Link to="/profile" className="hover:text-orange-300">
             Profile
           </Link>
+          <Link to="/callback" className="hover:text-orange-300">
+           Habit Tracker
+          </Link>
         </nav>
 
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/profile" element={<Profile />} />
+          <Route path="/callback" element={<CallbackDemo />} />
         </Routes>
       </div>
     </BrowserRouter>
