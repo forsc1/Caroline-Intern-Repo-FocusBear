@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import Home from './Home.jsx';
 import Profile from './Profile.jsx';
+import CallbackDemo from "./CallbackDemo";
 
 function App() {
   return (

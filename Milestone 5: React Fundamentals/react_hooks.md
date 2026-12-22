@@ -35,3 +35,17 @@ It should generally be avoided for simple calculations where memoization provide
 
 Without useMemo, the calculation runs every time the component re-renders, including when the highlight state changes. Whereas with useMemo, the calculation only needs to run again when the number limit changes. This hook could be useful when processing large collections of habit completion records or calculating user productivity statistics in Focus Bear.
 
+## Preventing Unnecessary Renders with useCallback
+
+### What problem does useCallback solve?
+
+useCallback maintains a consistent function reference between renders until its dependencies change. This can prevent unnecessary re-renders when functions are passed as props to memoised child components.
+
+### How does useCallback work differently from useMemo?
+
+useCallback memoises a function reference, whereas useMemo memoises the result of a calculation. Both can improve performance by avoiding unnecessary work during renders.
+
+### When would useCallback not be useful?
+
+useCallback may be unnecessary when a function is not passed to a memoised child component or used as a dependency in
+another hook. Excessive memoisation can also introduce unnecessary complexity without meaningful performance benefits.
