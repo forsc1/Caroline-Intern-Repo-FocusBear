@@ -1,20 +1,40 @@
-import { useState } from 'react';
-import Button from './Button.jsx';
+import { useSelector, useDispatch } from "react-redux";
+import { increment, decrement, reset } from "./counterSlice.js";
 
-function Counter() {
-  const [count, setCount] = useState(0);
+export default function Counter() {
+  const count = useSelector(state => state.counter.count);
+  const dispatch = useDispatch();
 
   return (
-    <div className="text-center">
-      <p className="mb-4 text-2xl font-bold text-amber-950">
-        Count: {count}
-      </p>
+    <div className="rounded-xl bg-white p-6 text-center shadow-md">
+      <h2 className="mb-4 text-2xl font-bold">
+        Redux Counter
+      </h2>
 
-      <Button onClick={() => setCount(previousCount => previousCount + 1)}>
-        Increment
-      </Button>
+      <p className="mb-4 text-3xl">{count}</p>
+
+      <div className="flex justify-center gap-3">
+        <button
+          onClick={() => dispatch(decrement())}
+          className="rounded-lg bg-stone-600 p-3 text-white"
+        >
+          Decrease
+        </button>
+
+        <button
+          onClick={() => dispatch(increment())}
+          className="rounded-lg bg-orange-600 p-3 text-white"
+        >
+          Increase
+        </button>
+
+        <button
+          onClick={() => dispatch(reset())}
+          className="rounded-lg bg-amber-800 p-3 text-white"
+        >
+          Reset
+        </button>
+      </div>
     </div>
   );
 }
-
-export default Counter;
